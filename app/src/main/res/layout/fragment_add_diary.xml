@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF0F2">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- 页面标题 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="写日记"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#3D2B1F"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- 白色圆角卡片 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_write_card"
+            android:padding="20dp">
+
+            <!-- 标题 label -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="标题"
+                android:textSize="16sp"
+                android:textColor="#8B6914"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- 标题输入框（ID 不变） -->
+            <EditText
+                android:id="@+id/et_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_input_rounded"
+                android:hint="给今天起个温暖的名字喵..."
+                android:textColorHint="#CCBBAA"
+                android:padding="14dp"
+                android:textSize="15sp"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- 内容 label -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="内容"
+                android:textSize="16sp"
+                android:textColor="#8B6914"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- 内容输入框（ID 不变） -->
+            <EditText
+                android:id="@+id/et_content"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:background="@drawable/bg_input_rounded"
+                android:gravity="top"
+                android:hint="写下今天的一点点快乐，或者是吐槽一下疲惫... 猫咪一直在听哦 📝"
+                android:textColorHint="#CCBBAA"
+                android:inputType="textMultiLine"
+                android:padding="14dp"
+                android:textSize="15sp"
+                android:layout_marginBottom="20dp"/>
+
+            <!-- 天气 + 心情（纵向 label，横向并排） -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="20dp">
+
+                <!-- 天气列 -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginEnd="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="天气"
+                        android:textSize="16sp"
+                        android:textColor="#8B6914"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="8dp"/>
+
+                    <!-- Spinner ID 不变 -->
+                    <Spinner
+                        android:id="@+id/spinner_weather"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@drawable/bg_input_rounded"
+                        android:padding="6dp"/>
+                </LinearLayout>
+
+                <!-- 心情列 -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginStart="8dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="心情"
+                        android:textSize="16sp"
+                        android:textColor="#8B6914"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="8dp"/>
+
+                    <!-- Spinner ID 不变 -->
+                    <Spinner
+                        android:id="@+id/spinner_mood"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:background="@drawable/bg_input_rounded"
+                        android:padding="6dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- 日期 label -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="日期"
+                android:textSize="16sp"
+                android:textColor="#8B6914"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+
+            <!-- 日期（ID 不变） -->
+            <TextView
+                android:id="@+id/tv_date"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_input_rounded"
+                android:drawableEnd="@android:drawable/ic_menu_today"
+                android:drawableTint="#8B6914"
+                android:padding="14dp"
+                android:textSize="15sp"
+                android:textColor="#3D2B1F"
+                android:layout_marginBottom="24dp"/>
+
+            <!-- 取消/保存按钮（ID 不变） -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_cancel"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:text="取消"
+                    android:textColor="#FFFFFF"
+                    android:textSize="17sp"
+                    app:backgroundTint="#FFBA55"
+                    app:cornerRadius="26dp"
+                    android:layout_marginEnd="8dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_save"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:text="保存"
+                    android:textColor="#FFFFFF"
+                    android:textSize="17sp"
+                    app:backgroundTint="#FF9500"
+                    app:cornerRadius="26dp"
+                    android:layout_marginStart="8dp"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">记一笔</string>
+
+    <string-array name="filter_types">
+        <item>按月统计</item>
+        <item>按日统计</item>
+    </string-array>
+
+    <string-array name="category_types">
+        <item>餐饮</item>
+        <item>交通</item>
+        <item>娱乐</item>
+        <item>购物</item>
+        <item>工资</item>
+        <item>其他</item>
+    </string-array>
+
+    <string name="nav_game">游戏</string>
+    <string name="maze_title">🧩 迷宫挑战(算法参考：https://github.com/StarWindv/PerfectMaze)</string>
+    <string name="maze_win">通关成功！用时 %1$d 分 %2$d 秒</string>
+    <string name="maze_restart">再玩一次</string>
+    <string name="maze_hint">滑动屏幕控制小人移动到出口 🚪</string>
+
+    <!-- ========== 个人中心相关 ========== -->
+
+    <!-- 用户信息 -->
+    <string name="user_id_prefix">ID: </string>
+    <string name="user_id_not_login">ID: 未登录</string>
+
+    <!-- 菜单标题 -->
+    <string name="menu_settings">功能设置</string>
+    <string name="menu_more">更多</string>
+
+    <!-- 功能项 -->
+    <string name="change_password">修改密码</string>
+    <string name="change_nickname">修改昵称</string>
+    <string name="clear_cache">清除缓存</string>
+    <string name="about">关于我们</string>
+    <string name="logout">退出登录</string>
+
+    <!-- 按钮文字 -->
+    <string name="confirm">确定</string>
+    <string name="cancel">取消</string>
+
+    <!-- 提示消息 -->
+    <string name="please_login">请先登录</string>
+    <string name="nickname_cannot_empty">昵称不能为空</string>
+    <string name="update_success">修改成功</string>
+    <string name="update_failed">修改失败：</string>
+
+    <!-- 密码修改相关 -->
+    <string name="enter_old_password">请输入原密码</string>
+    <string name="old_password_error">原密码错误，请重新输入</string>
+    <string name="password_length">新密码长度不能少于6位</string>
+    <string name="password_not_match">两次输入的密码不一致</string>
+    <string name="password_updated">密码修改成功</string>
+
+    <!-- 缓存相关 -->
+    <string name="clear_cache_confirm">确定要清除所有缓存文件吗？</string>
+    <string name="cache_cleared">缓存已清除</string>
+    <string name="clear_cache_failed">清除失败</string>
+
+    <!-- 头像相关 -->
+    <string name="avatar_updated">头像已更新</string>
+    <string name="avatar_update_failed">更新失败：</string>
+    <string name="process_image_failed">处理图片失败</string>
+
+    <!-- 关于我们 -->
+    <string name="about_message">记一笔 - 你的专属记账助手\n\n版本 1.0.0</string>
+
+    <!-- 退出登录 -->
+    <string name="logout_confirm">确定要退出吗？</string>
+
+    <!-- 版本信息 -->
+    <string name="version_info">版本 1.0.0</string>
+</resources>

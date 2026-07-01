@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Base.Theme.记一笔" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- 主色 -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- 强调色 -->
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- 背景 -->
+        <item name="android:colorBackground">@color/background</item>
+
+        <!-- 状态栏颜色（顶部时间/WiFi区域） -->
+        <item name="android:statusBarColor">@android:color/white</item>
+
+        <!-- 状态栏图标颜色变黑 -->
+        <item name="android:windowLightStatusBar">true</item>
+
+    </style>
+
+    <style name="Theme.记一笔" parent="Base.Theme.记一笔" />
+
+</resources>

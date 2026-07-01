@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ✅ 原项目必须保留的颜色，不能删 -->
+    <color name="primary">#FFB74D</color>
+    <color name="primary_dark">#F57C00</color>
+    <color name="white">#FFFFFF</color>
+    <color name="accent">#F0697A</color>
+    <color name="background">#FFE4B5</color>
+
+
+    <!-- 新增的颜色（我上次给你的） -->
+    <color name="bg_main">#FFE4B5</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="nav_gradient_start">#FFB74D</color>
+    <color name="nav_gradient_end">#F57C00</color>
+    <color name="color_income">#2DBD8F</color>
+    <color name="color_expense">#F0697A</color>
+    <color name="color_balance">#FF9800</color>
+    <color name="text_primary">#1F2D3D</color>
+    <color name="text_secondary">#8A9BB0</color>
+    <color name="divider_color">#EBF0F6</color>
+    <color name="nav_selected">#FF9800</color>
+    <color name="nav_unselected">#B0BEC5</color>
+    <color name="nav_background">#FFFFFF</color>
+
+    <color name="maze_wall">#2C0A0D</color>      <!-- 墙壁深色 -->
+    <color name="maze_path">#78616B</color>      <!-- 路径浅色 -->
+    <color name="maze_player">#FD930A</color>    <!-- 玩家红色 -->
+    <color name="maze_start">#952020</color>     <!-- 起点绿色 -->
+    <color name="maze_end">#9B59B6</color>       <!-- 终点紫色 -->
+    <color name="maze_solution">#F6CA82</color>  <!-- 路径橙色 -->
+</resources>
