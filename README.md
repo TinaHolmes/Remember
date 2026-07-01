@@ -115,18 +115,19 @@ Diary App/
 ## 📸 功能截图
 
 | 首页统计 | 记账页面 | 日记列表 |
+<img width="484" height="930" alt="2b761b3fe6f72fb26f6a34d51fc7b463" src="https://github.com/user-attachments/assets/cc3af418-0175-4c7a-a6e4-0653f16d3a5a" />
+
 |:---:|:---:|:---:|
 | 收支概览 | 添加记录 | 日记浏览 |
+<img width="720" height="1242" alt="a7e927f4c049657bc95d5132435f06da" src="https://github.com/user-attachments/assets/7b1c1053-f8cf-4ded-81be-c06cde859bcf" />
+<img width="1179" height="1174" alt="image" src="https://github.com/user-attachments/assets/90d39c0e-8d78-43c2-afdf-5094a7dd9aec" />
 
 | 数据图表 | 个人中心 | 迷宫游戏 |
 |:---:|:---:|:---:|
 | 统计图表 | 用户设置 | 迷宫挑战 |
+<img width="571" height="1090" alt="c94725081eee581b68ae26f5f5c685ae" src="https://github.com/user-attachments/assets/956430b5-73bb-45eb-aa10-098af8980176" />
 
----
 
-## 🔒 安全提醒
-
-⚠️ **请勿将 API Key 直接硬编码在代码中！** 建议将敏感密钥放入 `local.properties` 或使用环境变量/加密存储。如已误提交，请及时在对应平台重置密钥。
 
 ---
 
