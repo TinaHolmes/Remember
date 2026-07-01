@@ -1,5 +1,7 @@
 package com.example.remember.network;
 
+import com.example.remember.BuildConfig;
+
 import okhttp3.*;
 import org.json.JSONArray;
 import org.json.JSONObject;
@@ -7,7 +9,8 @@ import java.io.IOException;
 
 public class DeepSeekService {
 
-    private static final String API_KEY = "sk-159baa07b41b43f3bc432e0dd92dbc81";
+    // API Key 现在从 BuildConfig 读取（由 local.properties 注入，不会提交到 Git）
+    private static final String API_KEY = BuildConfig.DEEPSEEK_API_KEY;
 
     private static final String URL =
             "https://api.deepseek.com/chat/completions";
